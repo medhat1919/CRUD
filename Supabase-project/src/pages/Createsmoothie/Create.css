@@ -1,0 +1,51 @@
+.create {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #242121;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    color: #fff;
+    box-sizing: border-box;
+    border: 0.5px solid #ccc;
+  }
+  
+  .create h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .create form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .create label {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .create input,
+  .create textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+     
+    border-radius: 4px;
+  }
+  
+  .create button {
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .create button:hover {
+    background: #0056b3;
+    }
+   
+  
+   
+ 

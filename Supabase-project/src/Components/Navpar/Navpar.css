@@ -1,0 +1,39 @@
+.navpar {
+  text-align: center;
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;color: rgba(255, 255, 255, 0.87);
+
+}
+hr{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 15px 15px rgb(255, 255, 255)  ;
+width: 100%;
+}
+
+.navpar h1 {
+  font-size: 3em;
+  line-height: 1.1;;
+}
+.navpar button {
+ background: #0762c3;
+    color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  margin: 10px;
+}
+.navpar button:hover {
+    background-color: #241c80;
+}
+ 
+.navpar button:focus {
+    background-color: #241c80;
+}

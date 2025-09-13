@@ -1,0 +1,38 @@
+.home{
+    color: rgba(255, 255, 255, 0.87);
+    box-sizing: border-box;
+    padding: 20px;
+    display: flex;
+ 
+}
+
+.home .map .order{
+   
+    display: flex;
+     align-items: center;
+     gap: 20px;
+      margin-bottom: 20px;
+  }
+  .home .map .order button{
+ background: #0762c3;
+    color: #fff;    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+     cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  .home .map .order button:hover{
+    background-color: #241c80;
+  }
+  .home .map .order button:focus {
+    background-color: #241c80;
+  }
+
+  .home .grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
